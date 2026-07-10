@@ -1,0 +1,6 @@
+{
+  "name": "Agente Auditor SST Pro",
+  "description": "Herramienta técnica para auditoría de Seguridad y Salud en el Trabajo basada en el Decreto 1072 de 2015 y la metodología GTC 45.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
